@@ -36,11 +36,11 @@
   </picture>
 </a>
 
-<a href="https://apps.apple.com/us/app/douos/id6773022070?l=zh-Hans-CN">
+<a href="https://isdou.app/xiaodou/">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/cards/track3_douos_dark.svg?v=4">
     <source media="(prefers-color-scheme: light)" srcset="assets/cards/track3_douos_light.svg?v=4">
-    <img alt="Track 03: DOUOS — 住在手机里的 AI 朋友" src="assets/cards/track3_douos_light.svg?v=4" width="100%" />
+    <img alt="Track 03: 小豆 (DouOS) — 有性格、不灌鸡汤的 iPhone & Mac 原生 AI 朋友（免邀请码 · 记忆由你确认 · App Store 搜 DouOS）" src="assets/cards/track3_douos_light.svg?v=4" width="100%" />
   </picture>
 </a>
 
