@@ -103,4 +103,8 @@
   </picture>
 </a>
 
+<br/><br/>
+
+<sub><a href="https://isdou.dev/">isdou.dev</a> · <a href="https://colab.isdou.dev/">Colab Studio</a> (<a href="https://github.com/isdou/colab-studio">GitHub</a> / <a href="https://www.npmjs.com/package/colab-studio">npm</a>) · <a href="https://isdou.app/">isdou.app</a> · <a href="https://isdou.com/docs">Docs</a></sub>
+
 </div>
